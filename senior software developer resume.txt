@@ -1,0 +1,81 @@
+# RAHUL SHARMA
+**Senior Software Developer**
+
+Mumbai, Maharashtra, India  
+Email: rahul.sharma@example.com  
+Phone: +91 XXXXX XXXXX
+
+## PROFESSIONAL SUMMARY
+
+Results-driven Senior Software Developer with 7+ years of experience in designing, developing, testing, and deploying scalable software applications. Expertise in Java, Python, JavaScript, full-stack development, cloud computing, and microservices architecture. Experienced in leading development teams, optimizing application performance, and delivering high-quality software solutions using Agile methodologies.
+
+## TECHNICAL SKILLS
+
+- **Programming Languages:** Java, Python, JavaScript, TypeScript, C++
+- **Frontend:** HTML, CSS, React.js, Angular, Bootstrap
+- **Backend:** Node.js, Express.js, Spring Boot, Django
+- **Databases:** MySQL, PostgreSQL, MongoDB, Redis
+- **Cloud Platforms:** AWS, Microsoft Azure
+- **DevOps:** Docker, Kubernetes, Jenkins, CI/CD
+- **Tools:** Git, GitHub, Jira, Postman, VS Code
+- **Methodologies:** Agile, Scrum, SDLC
+- **Core Skills:** REST APIs, Microservices, System Design, Data Structures and Algorithms
+
+## PROFESSIONAL EXPERIENCE
+
+**Senior Software Developer | ABC Technologies, Mumbai**  
+January 2022 – Present
+
+- Designed and developed scalable enterprise-level web applications.
+- Led a team of six software developers.
+- Improved application performance by 35% through code and database optimization.
+- Developed secure REST APIs and microservices.
+- Implemented automated CI/CD pipelines using Jenkins and Docker.
+- Conducted code reviews and mentored junior developers.
+- Managed cloud-based application deployment using AWS.
+
+**Software Developer | XYZ Solutions, Mumbai**  
+June 2019 – December 2021
+
+- Developed responsive web applications using React.js and Node.js.
+- Integrated third-party APIs and payment gateways.
+- Designed and maintained relational and NoSQL databases.
+- Performed software testing, debugging, and troubleshooting.
+- Collaborated with cross-functional teams to deliver software projects.
+
+## PROJECTS
+
+**Enterprise E-Commerce Platform**
+- Developed a scalable e-commerce platform using React.js, Spring Boot, and PostgreSQL.
+- Implemented secure authentication, payment integration, and inventory management.
+
+**AI-Based Recruitment Management System**
+- Developed a resume screening and job matching application using Python and NLP.
+- Implemented automated candidate ranking and skill-based matching.
+
+**Cloud-Based Employee Management System**
+- Developed an employee management application using Node.js, MongoDB, and AWS.
+- Implemented role-based access control and automated reporting.
+
+## EDUCATION
+
+**Master of Computer Applications (MCA)**  
+University of Mumbai | 2017–2019
+
+**Bachelor of Science in Information Technology (B.Sc. IT)**  
+University of Mumbai | 2014–2017
+
+## CERTIFICATIONS
+
+- AWS Certified Solutions Architect – Associate
+- Oracle Certified Professional: Java SE Developer
+- Microsoft Certified: Azure Developer Associate
+- Professional Scrum Master I (PSM I)
+
+## SOFT SKILLS
+
+Team Leadership, Problem-Solving, Communication, Analytical Thinking, Time Management, Decision-Making.
+
+## LANGUAGES
+
+English, Hindi, Marathi.

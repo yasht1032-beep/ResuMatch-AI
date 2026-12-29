@@ -1,0 +1,22 @@
+
+
+ job description - Senior Software Developer
+
+We are looking for a Senior Software Developer to design, build, and maintain reliable web applications. You will work with product managers, designers, and engineers to deliver features from planning through deployment.
+
+Responsibilities
+- Develop and maintain backend services and REST APIs using Node.js, Python, or Java.
+- Build responsive user interfaces using JavaScript, TypeScript, React, or similar frameworks.
+- Design and work with SQL or NoSQL databases, including MongoDB.
+- Write clean, reusable code and review code submitted by other developers.
+- Troubleshoot production issues and improve application performance, security, and reliability.
+- Collaborate with cross-functional teams, estimate work, and communicate progress.
+- Create and maintain unit and integration tests and contribute to CI/CD workflows.
+
+Qualifications
+- 5 or more years of professional software development experience.
+- Strong programming skills in JavaScript or TypeScript and experience with Node.js.
+- Experience building REST APIs and working with MongoDB or relational databases.
+- Familiarity with Git, automated testing, and cloud deployment.
+- Ability to explain technical decisions and mentor less experienced developers.
+- Bachelor's degree in Computer Science or equivalent practical experience.

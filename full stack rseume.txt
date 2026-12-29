@@ -1,0 +1,33 @@
+Rahul Sharma
+Mumbai, Maharashtra, India | +91 9876543210 | rahul.sharma@email.com | linkedin.com/in/rahulsharma | github.com/rahulsharma
+
+PROFESSIONAL SUMMARY
+Results-driven Full Stack Web Developer with 2+ years of experience designing, developing, and deploying scalable web applications. Proficient in HTML, CSS, JavaScript, React, Node.js, and SQL databases. Strong background in building RESTful APIs, optimizing frontend web performance, and managing version control using Git.
+
+TECHNICAL SKILLS
+- Frontend Languages & Frameworks: HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, Bootstrap
+- Backend & Databases: Node.js, Express.js, SQL, PostgreSQL, MongoDB
+- Tools & Version Control: Git, GitHub, VS Code, Postman, REST APIs
+- Core Concepts: Object-Oriented Programming, Data Structures, Web Performance Optimization
+
+WORK EXPERIENCE
+Software Developer | TechCorp Solutions, Mumbai
+January 2024 - Present
+- Developed and maintained responsive web application dashboards using React.js, HTML, CSS, and Tailwind CSS, increasing user engagement by 25%.
+- Built RESTful API endpoints in Node.js connected with SQL databases to process over 10,000 daily user queries.
+- Collaborated with UI/UX designers and backend teams via Git and GitHub to streamline sprint deliveries in an Agile environment.
+- Improved frontend website load speed by 35% by implementing lazy loading and code splitting.
+
+Junior Web Developer | Innovate Tech, Pune
+July 2022 - December 2023
+- Implemented core web features using raw HTML, CSS, and vanilla JavaScript.
+- Wrote efficient SQL queries for data retrieval and database management.
+- Tested and debugged web application bugs using Chrome DevTools and Postman.
+
+EDUCATION
+Bachelor of Engineering (B.E.) in Computer Engineering
+University of Mumbai | Passing Year: 2022 | CGPA: 8.8 / 10.0
+
+PROJECTS
+AI-Based Resume Screening System (HTML, CSS, JavaScript)
+- Created a single-page full-stack web tool that parses resume text, matches candidate skills against job descriptions, and calculates weighted ATS scores.

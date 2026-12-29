@@ -1,0 +1,32 @@
+ALEX MORGAN
+Data Analyst
+Email: alex.morgan@example.com | Phone: (555) 010-2048 | Location: Austin, TX
+LinkedIn: linkedin.com/in/alex-morgan-demo
+
+PROFESSIONAL SUMMARY
+Data Analyst with 3 years of experience turning sales, product, and customer data into clear recommendations. Skilled in SQL, Python, Excel, Power BI, Tableau, dashboard development, data validation, and communicating findings to non-technical teams. Improved reporting speed and data quality through reusable queries and automated workflows.
+
+SKILLS
+SQL (PostgreSQL, MySQL) | Python (pandas) | Excel (PivotTables, Power Query) | Power BI | Tableau | Data cleaning | Statistical analysis | KPI reporting | Dashboard development | A/B testing | Data visualization | Stakeholder communication
+
+PROFESSIONAL EXPERIENCE
+Data Analyst | Northstar Retail Co. | Austin, TX | June 2023 - Present
+- Built and maintained 12 Power BI dashboards tracking revenue, conversion, returns, and inventory KPIs for sales and operations teams.
+- Wrote SQL queries across 2 million order and customer records, reducing weekly reporting time from 8 hours to 2 hours.
+- Automated data cleaning and reconciliation with Python and pandas, reducing recurring spreadsheet errors by 30%.
+- Analyzed customer retention and purchasing trends; recommendations contributed to a 9% increase in repeat purchases over two quarters.
+- Partnered with five stakeholders to define metric definitions and document reporting requirements.
+
+Junior Data Analyst | BrightPath Services | Austin, TX | July 2021 - May 2023
+- Combined data from CRM, web analytics, and support systems using SQL and Excel to prepare weekly performance reports.
+- Created Tableau dashboards for 15 customer support and marketing metrics, helping managers identify a 14% rise in response time.
+- Supported A/B test analysis for email campaigns; the winning subject-line test improved click-through rate by 11%.
+- Validated source data and documented quality issues, improving monthly report accuracy from 92% to 98%.
+
+EDUCATION
+Bachelor of Science in Information Systems | Central Texas University | Austin, TX | 2021
+
+PROJECT
+Retail Demand Forecasting | 2024
+- Analyzed two years of daily sales data with Python and pandas to identify seasonal demand patterns across 20 product categories.
+- Presented an interactive Power BI report with forecast scenarios and inventory recommendations.
